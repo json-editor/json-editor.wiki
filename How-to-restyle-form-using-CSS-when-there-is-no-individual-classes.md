@@ -1,4 +1,4 @@
-You don't need to apply classes in order to restyle the form. You can use the "data-schemapath" attribute to select the various parts.
+You don't need to apply classes in order to restyle the form. You can use the "**data-schemapath**" attribute to select the various parts.
 
 Let's take an example schema:
 ````javascript
@@ -14,7 +14,7 @@ Let's take an example schema:
   }
 }
 ````
-When this schema is viewed in the browser, the container element for the "name" field will have the "data-schemapath" set to "root.name". With this as the base, you can style the various elements of the editor field to your likings.
+When this schema is viewed in the browser, the container element for the "name" field will have the "**data-schemapath**" set to "root.name". With this as the base, you can style the various elements of the editor field to your likings.
 
 Example CSS:
 ````css
@@ -23,4 +23,4 @@ Example CSS:
   background: purple;
 }
 ````
-Another option is to create a custom [theme](https://github.com/json-editor/json-editor/wiki#theme-srcthemejs). That way you have control over most of the output.
+Another option is to create a custom [theme](https://github.com/json-editor/json-editor/wiki#theme-srcthemejs). That way you have full control over all the output.
