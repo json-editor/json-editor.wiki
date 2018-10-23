@@ -5,9 +5,6 @@ Let's take an example schema:
 {
   "title": "Person",
   "type": "object",
-  "required": [
-    "name"
-  ],
   "properties": {
     "name": {
       "type": "string",
@@ -19,11 +16,11 @@ Let's take an example schema:
 ````
 When this schema is viewed in the browser, the container element for the "name" field will have the "data-schemapath" set to "root.name". With this as the base, you can style the various elements of the editor field to your likings.
 
-Example:
+Example CSS:
 ````css
 /* Changing the background of the inputfield */
 [data-schemapath='root.name'] input {
   background: purple;
 }
 ````
-Another option is to create a custom theme. That way you have control over most of the output.
+Another option is to create a custom [theme](https://github.com/json-editor/json-editor/wiki#theme-srcthemejs). That way you have control over most of the output.
