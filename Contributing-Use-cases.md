@@ -1,5 +1,3 @@
-# Contributing Use-cases
-
 Example workflow based on https://github.com/json-editor/json-editor/issues/180#issuecomment-433689965
 - One or more reported issues lead to a wiki page, that discusses the design process for a new major release that covers the issues or improvements.
 - The documentation is created before the implementation actually happens.
