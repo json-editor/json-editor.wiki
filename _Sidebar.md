@@ -1,0 +1,1 @@
+[Restructuring files](https://github.com/json-editor/json-editor/wiki/Restructuring-files)
