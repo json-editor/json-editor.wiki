@@ -23,5 +23,5 @@ Just remove the template engines you don't need/use from the **src/templates/** 
 Just remove the Icon libraries you don't use from the **src/iconlibs/** folder before building the dist files.
 
 ### Excluding Editors:
+Just remove the editors you don't need/use from the **src/editors/additional/** folder before building the dist files.<br>
 _Editors are divided into two sections: "core" and "additional". Only the "additional" editors can be excluded as the "core" editors._
-Just remove the editors you don't need/use from the **src/editors/additional/** folder before building the dist files.
