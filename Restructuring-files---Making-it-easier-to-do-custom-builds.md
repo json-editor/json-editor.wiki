@@ -7,7 +7,9 @@ The editors could then be split up in two:
 1) The essential ones like string, select, numbers etc. which are tied to the main validation function.
 2) "Fancy" editors, like the Starrating, Signature etc.
 
-<hr>
+
+***
+
 
 ## Building a custom version.
 
@@ -23,5 +25,8 @@ Just remove the template engines you don't need/use from the **src/templates/** 
 Just remove the Icon libraries you don't use from the **src/iconlibs/** folder before building the dist files.
 
 ### Excluding Editors:
+* **This part will require changes in the editor files so that each editor contains the initialization code (and maybe also validators?)**
+* **Also requires changes in the Gruntfile.js, so that each editor is not referenced directly by name.**
+
 Just remove the editors you don't need/use from the **src/editors/additional/** folder before building the dist files.<br>
 _Editors are divided into two sections: "core" and "additional". Only the "additional" editors can be excluded as the "core" editors._
