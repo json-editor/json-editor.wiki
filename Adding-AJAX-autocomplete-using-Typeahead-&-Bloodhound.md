@@ -133,5 +133,5 @@ editor.on('ready', function() {
 });
 ````
 
-Once you have done the above, you can try typing a couple letters of a roadname (Danish roadname is used in example).
-If everything works, you should see a dropdown blow the input field with a list of suggestions.
+Once you have done the above, try typing a couple letters of a road name (Danish road name API is used in example).
+If everything works, you should see a drop-down with a list of suggestions.
