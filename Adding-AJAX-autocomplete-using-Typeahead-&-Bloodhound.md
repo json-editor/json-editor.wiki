@@ -1,6 +1,6 @@
 This example shows how to add autocomplete/autosuggest using Twitter Typeahead + Bloodhound plugins.
 
-The example uses the Danish Roadname API (because it doesn't require any authentication 😄), but you can use whatever API you like (See the documentation for Typeahead/Bloodhound)
+The example uses the Danish Roadname API (because it doesn't require any authentication 😄), but you can use whatever API you like (See the [documentation](https://github.com/corejavascript/typeahead.js) for Typeahead/Bloodhound)
 
 
 ### First, you will need to add these 2 javascript libraries to your setup
