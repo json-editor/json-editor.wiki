@@ -62,7 +62,8 @@ Here's an example setup:
 
 ### And finally, the JavaScript code to initialize the Typeahead/Bloodhound engine and attach it to a JSON-Editor input field.
 ````javascript
-// Initialize the Typeahead/Bloodhound engine (See Typeahead/Bloodhound documentation for more info)
+// Initialize the Typeahead/Bloodhound engine
+// (See Typeahead/Bloodhound documentation for more info)
 var roadEngine = new Bloodhound({
   datumTokenizer: Bloodhound.tokenizers.obj.whitespace("tekst"),
   queryTokenizer: Bloodhound.tokenizers.whitespace,
