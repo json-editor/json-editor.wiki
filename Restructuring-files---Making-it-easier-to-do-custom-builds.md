@@ -25,8 +25,8 @@ Just remove the template engines you don't need/use from the **src/templates/** 
 Just remove the Icon libraries you don't use from the **src/iconlibs/** folder before building the dist files.
 
 ### Excluding Editors:
-* **This part will require changes in the editor files so that each editor contains the initialization code (and maybe also validators?)**
-* **Also requires changes in the Gruntfile.js, so that each editor is not referenced directly by name.**
+> * This part will require changes in the editor files so that each editor contains the initialization code (and maybe also validators?)
+> * Also requires changes in the Gruntfile.js, so that each editor is not referenced directly by name.
 
 Just remove the editors you don't need/use from the **src/editors/additional/** folder before building the dist files.<br>
 _Editors are divided into two sections: "core" and "additional". Only the "additional" editors can be excluded as the "core" editors are mandatory._
