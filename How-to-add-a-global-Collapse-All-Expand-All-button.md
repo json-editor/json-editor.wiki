@@ -1,6 +1,6 @@
 This example code will create a "Collapse All/Expand All" button and place it just after the root element header.
 
-The button will toggle the collapsed state of all array or object editors.
+The button is created using the theme and icons defined in the options and will toggle the collapsed state of all array or object editors when clicked.
 
 ````javascript
 var editor = new JSONEditor(element, options);
