@@ -8,8 +8,8 @@ var editor = new JSONEditor(element, options);
 editor.on('ready',function() {
 
   // Create buttom and insert it after the root header
-  var button = editor.root.getButton("Collapse All","collapse","Collapse All");
-  button.value = "1";
+  var button = editor.root.getButton('Collapse All','collapse','Collapse All');
+  button.value = '1';
   var button_holder = editor.root.theme.getHeaderButtonHolder();
   button_holder.appendChild(button);
   editor.root.header.parentNode.insertBefore(button_holder, editor.root.header.nextSibling);
@@ -20,7 +20,7 @@ editor.on('ready',function() {
     e.stopPropagation();
 
     // Toggle the value on the button
-    this.value = this.value == "1" ? "0" : "1";
+    this.value = this.value == '1' ? '0' : '1';
 
     // Loop through all editors
     for (var key in editor.editors) {
@@ -32,14 +32,14 @@ editor.on('ready',function() {
             ed.editor_holder.style.display = '';
             ed.collapsed = false;
             ed.setButtonText(ed.toggle_button,'','collapse',ed.translate('button_collapse'));
-            ed.setButtonText(this,'Collapse All','collapse',"Collapse All");
+            ed.setButtonText(this,'Collapse All','collapse','Collapse All');
           }
           else {
             // Collapse
             ed.editor_holder.style.display = 'none';
             ed.collapsed = true;
             ed.setButtonText(ed.toggle_button,'','expand',ed.translate('button_expand'));
-            ed.setButtonText(this,'Expand All','expand',"Expand All");
+            ed.setButtonText(this,'Expand All','expand','Expand All');
           }
         }
       }
