@@ -46,4 +46,6 @@ editor.on('ready',function() {
     }
 
   },false);
+
+});
 ````
