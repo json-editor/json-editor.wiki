@@ -1,4 +1,5 @@
 This example code will create a "Collapse All/Expand All" button and place it just after the root element header.
+
 The button will toggle the collapsed state of all array or object editors.
 
 ````javascript
