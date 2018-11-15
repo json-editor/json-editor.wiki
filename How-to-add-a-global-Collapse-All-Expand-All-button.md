@@ -25,11 +25,11 @@ editor.on('ready',function() {
     // Change text on the button
     if (this.value == "1") {
       // Expand
-      ed.setButtonText(this,'Collapse All','collapse','Collapse All');
+      editor.root.setButtonText(this,'Collapse All','collapse','Collapse All');
     }
     else {
       // Collapse
-      ed.setButtonText(this,'Expand All','expand','Expand All');
+      editor.root.setButtonText(this,'Expand All','expand','Expand All');
     }
 
     // Loop through all editors
