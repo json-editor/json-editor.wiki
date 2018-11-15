@@ -26,7 +26,7 @@ editor.on('ready',function() {
     for (var key in editor.editors) {
       if (editor.editors.hasOwnProperty(key)) {
         var ed = editor.editors[key];
-        if (['array', 'object'].indexOf(ed.schema.type) !== -1) {
+        if (['array', 'object'].indexOf(ed.schema.type) !== -1 && ed.editor_holder) {
           if (this.value == "1") {
             // Expand
             ed.editor_holder.style.display = '';
