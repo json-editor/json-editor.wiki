@@ -22,7 +22,7 @@ editor.on('ready',function() {
     // Toggle the value on the button
     this.value = this.value == '1' ? '0' : '1';
 
-    // Change text on the button
+    // Change the text/icon on the button
     if (this.value == '1') {
       // Expand
       editor.root.setButtonText(this,'Collapse All','collapse','Collapse All');
