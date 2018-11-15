@@ -23,7 +23,7 @@ editor.on('ready',function() {
     this.value = this.value == '1' ? '0' : '1';
 
     // Change text on the button
-    if (this.value == "1") {
+    if (this.value == '1') {
       // Expand
       editor.root.setButtonText(this,'Collapse All','collapse','Collapse All');
     }
@@ -37,7 +37,7 @@ editor.on('ready',function() {
       if (editor.editors.hasOwnProperty(key)) {
         var ed = editor.editors[key];
         if (['array', 'object'].indexOf(ed.schema.type) !== -1 && ed.editor_holder) {
-          if (this.value == "1") {
+          if (this.value == '1') {
             // Expand
             ed.editor_holder.style.display = '';
             ed.collapsed = false;
