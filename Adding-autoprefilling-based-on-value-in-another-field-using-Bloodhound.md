@@ -92,5 +92,5 @@ Typeahead + Bloodhound - [typeahead.bundle.min.js](https://cdnjs.com/libraries/c
   });
 ````
 
-Once you have done the above, try typing a 4 digit zipcode like 2100, 2200 etc. (Danish road name API is used in example).
-If everything works, you should see the city field being autofilled once the zip field looses focus.
+Once you have done the above, try typing a 4 digit zip code like 2100, 2200 etc. (Danish road name API is used in example).
+If everything works, you should see the city field being auto-filled once the zip field loses focus.
