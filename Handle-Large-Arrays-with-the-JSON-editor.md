@@ -21,12 +21,12 @@ The ___LargeArrayEditor___ is a JavaScript-Class with the following attributes a
 ```
 Use font-awesome icons for calling the methods of the ___LargeArrayEditor___. By calling the JSON editor just a single record (hash/object) of the array the javascript timeout problem in a browser is solved and you are able to handle large arrays with the JSON editor. 
 
-An example implementation of the LargeArray implementation can be seen in a [fork of this repository](https://niebert.github.io/json-editor/). If you checkout the [forked directory of json-editor](https://www.github.com/niebert/json-editor/) you  find the may library in ___docs/largearray/js/editor4json.js___. The methods of the class do the following:
+An example implementation of the LargeArray implementation can be seen in a [fork of original jdorn repository](https://github.com/niebert/json-editor-dorn). If you checkout the [forked directory of json-editor](https://github.com/niebert/json-editor-dorn) you  find the may library in ___docs/largearray/js/editor4json.js___. The methods of the class do the following:
 
 ## Javascript Class: Editor4JSON
 * created Javascript Class Creator JSCC 2017/07/07 13:36:48
-* https://niebert.github.io/JavascriptClassCreator
-* File: [https://www.github.com/niebert/json-editor/docs/largearray/js/editor4json.js](https://github.com/niebert/json-editor/blob/master/docs/largearray/js/editor4json.js)
+* https://github.com/niebert/JavascriptClassCreator
+* File: [https://github.com/niebert/Editor4JSON/blob/master/docs/js/editor4json.js](https://github.com/niebert/Editor4JSON/blob/master/docs/js/editor4json.js)
 * Example shows furthermore how to load/save a file with [FileSaver.js](https://github.com/eligrey/FileSaver.js/)
 * Use [UglifyJS Online](https://skalman.github.io/UglifyJS-online/) to compress code.
  
