@@ -19,7 +19,7 @@ The ___LargeArrayEditor___ is a JavaScript-Class with the following attributes a
      this.prev()  // Method: this.current-- if this.current > 0
      this.edit()  // Method: call the JSON Editor for current record in editor
 ```
-Use font-awesome icons for calling the methods of the ___LargeArrayEditor___. By calling the JSON editor just a single record (hash/object) of the array the javascript timeout problem in a browser is solved and you are able to handle large arrays with the JSON editor. 
+Use font-awesome icons for calling the methods of the ___LargeArrayEditor___. By calling the JSON editor just submit a single record (hash/object) to the JSON editor and the onchange event in the JSON editor could update the record in the array. The javascript timeout problem in a browser is solved and you are able to handle large arrays with the JSON editor. 
 
 An example implementation of the LargeArray implementation can be seen in a [fork of original jdorn repository](https://github.com/niebert/json-editor-dorn). If you checkout the [forked directory of json-editor](https://github.com/niebert/json-editor-dorn) you  find the may library in ___docs/largearray/js/editor4json.js___. The methods of the class do the following:
 
