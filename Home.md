@@ -1,6 +1,6 @@
 This wiki is intended for people who want to understand JSON Editor's code structure in order to hack, contribute to, or customize the code.  If you simply want to use JSON Editor as is, the README should suffice.
 
-This document assumes basic knowledge of JSON Schema.
+This document assumes a basic knowledge of [JSON Schema](https://json-schema.org/understanding-json-schema/index.html).
 
 This document is a work in progress.  More will be added soon.
 
