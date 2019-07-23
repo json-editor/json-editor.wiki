@@ -12,5 +12,7 @@ JSONEditor.defaults.editors.select.prototype.getValue = function() {
 Here's another example of overriding the ``sanitize`` function of the integer editor, so instead of clearing invalid values in the input field it will retain the value.
 
 ````javascript
-JSONEditor.defaults.editors.integer.prototype.sanitize = function(value) {return value};
+JSONEditor.defaults.editors.integer.prototype.sanitize = function(value) {
+  return value;
+};
 ````
