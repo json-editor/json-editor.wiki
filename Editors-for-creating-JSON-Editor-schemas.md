@@ -33,7 +33,7 @@ If the array contains more than one element, all elements are treated as `oneOf`
 
 } 
 ```
-    The `oneOf` element in the JSON provides the feature in the JSON editor, that
+  The `oneOf` element in the JSON provides the feature in the JSON editor, that
 * start https://niehausbert.gitlab.io/JSON2Schema in your browser and copy your JSON into the editor **JSON Input**
 * press button **create JSON Schema** and change the label and descriptions for the input data. Save the JSON schema by presing the **export JSON Schema** button.
 * press the **create JSON Editor** to see how your JSON editor will look like.
