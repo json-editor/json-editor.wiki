@@ -11,7 +11,7 @@ You can use the following Schema Creators to help you create your schema.
          "age": 35
       } 
    ],
-   "colorshirt":#440000 
+   "colorshirt": "#440000" 
 
 } 
 ```
@@ -29,7 +29,7 @@ If the array contains more than one element, all elements are treated as `oneOf`
          "email": "noname@example.com"
       }  
    ],
-   "colorshirt":#440000 
+   "colorshirt": "#440000" 
 
 } 
 ```
