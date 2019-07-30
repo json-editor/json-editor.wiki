@@ -1,6 +1,6 @@
 You can use the following Schema Creators to help you create your schema.
 
-## Create a JSON Editor in 5 minutes for your JSON
+## [Create a JSON Editor](https://niehausbert.gitlab.io/JSON2Schema) in 5 minutes for your JSON
 * Select a JSON of your choice. If your JSON contains an array, then each array should contain only a **single** element. 
 ```json
 {
@@ -38,6 +38,7 @@ If the array contains more than one element, all elements are treated as `oneOf`
 * press button **create JSON Schema** and change the label and descriptions for the input data. Save the JSON schema by presing the **export JSON Schema** button.
 * press the **create JSON Editor** to see how your JSON editor will look like.
 * under the JSON Editor you will find an export button. Save `jsoneditor_app.zip` by pressing the **Export JSON Editor** button. 
+* see https://www.gitlab.com/niehausbert/JSON2Schema for further details
 
 ## [JSON2Schema](https://niebert.github.io/JSON2Schema/) by [niebert](https://github.com/niebert)
 
