@@ -6,8 +6,8 @@ You can use the following Schema Creators to help you create your schema.
 {
    "players":[
       {
-         "first": "Peter,
-         "last": "Miller,
+         "first": "Peter",
+         "last": "Miller",
          "age": 35
       } 
    ],
@@ -20,12 +20,12 @@ If the array contains more than one element, all elements are treated as `oneOf`
 {
    "players":[
       {
-         "firstname": "Peter,
-         "lastname": "Miller,
+         "firstname": "Peter",
+         "lastname": "Miller",
          "age": 35
       },
       {
-         "name": "Peter Miller,
+         "name": "Peter Miller",
          "email": "noname@example.com"
       }  
    ],
