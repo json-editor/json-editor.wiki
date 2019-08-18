@@ -59,3 +59,6 @@ ed.disable();
 if(editor.isHidden()) alert("Editor is hidden!");
 
 ```
+
+## Implementation
+If you want to have the `hide()` and `show()` methods in you fork available, analyse the definition of the basic editor class in This basic class is extended for specific purpose of JSON editors in the tree node e.g. for arrays, numbers, strings, colors, dates, ... .
