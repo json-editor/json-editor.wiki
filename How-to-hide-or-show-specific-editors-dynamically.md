@@ -114,15 +114,38 @@ The key/value pair for the firstname `first` is of data schema type `string`. Th
 </div>
 ```  
 ### Access to Editors in the DOM
-If we want to access this editor in the DOM we can use the following options without altering the current code of the JSON Editor. With the following code you get all editors with the `data-schemapath="root.name.first"`. It can be more than one, if you have more instances of the JSON editor handled in your DOM.  
+If we want to access this editor in the DOM we can use the following options without altering the current code of the JSON Editor. With the following code you get all editors with the `data-schemapath="root.name.first"`. It can be more than one, if you have more instances of the JSON editor created in your DOM.  
 ```javascript
-var ed_array = document.querySelectorAll('[data-schemapath="root.name.first"]'); 
+var ed_array = document.querySelectorAll("selector[data-schemapath='root.name.first']");
 ```
 If you use JQuery in your project you can select the editors with:
 ```javascript
 var ed_array = $('[data-schemapath="root.name.first"]'); 
 ```
- 
+If you have just one JSON editor in your DOM, then you can use `querySelector()` instead of `querySelectorAll()`:
+```javascript
+var ed = document.querySelector("selector[data-schemapath='root.name.first']");
+```
+If you do not use the library `JQuery` you can hide the editors by 
+```javascript
+function showNode(pNode,pDisplay) {
+	var vDisplay = pDisplay || "inline";
+	if (pNode) {
+		pNode.style.display = vDisplay;
+		//pNode.style.display = "inline"; // "block"
+		pNode.style.visibility = "visible";
+	};
+};
+var ed = document.querySelector("selector[data-schemapath='root.name.first']");
+showNode(ed,"block");
+```
+The same with `JQuery`:
+```javascript
+var ed_array = $('[data-schemapath="root.name.first"]'); 
+for (var i=0;i< ed_array.length;i++) {
+   ed_array[i].hide();
+}
+```
 ## Git-Clone, Fork and Pull Request
 The modification can be performed in 2 different ways:
 
