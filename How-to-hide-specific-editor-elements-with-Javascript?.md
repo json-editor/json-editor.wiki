@@ -14,7 +14,7 @@ A click on the menu item  `Data` calls another script that
 * hides the `root.settings` part of the JSON editor.
 Hiding and showing editor support users of [WebApps](https://en.wikiversity.org/wiki/WebApps_with_LocalStorage_and_AppCache) to get just the selected part of the JSON editor. 
 
-## API Definition 
+## API Definition for Show/Hide Method
 First we analyse the existing syntax for instances of the JSON editors. We look at the method `disable()` that is available of the each editor tree nodes (i.e. root node is the entire editor or subeditors with a specific ID e.g. `root.location`): 
 ```javascript
 // Disable entire form
