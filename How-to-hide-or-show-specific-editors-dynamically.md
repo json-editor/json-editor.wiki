@@ -95,6 +95,20 @@ Application of this syntax to the methods `hide()`, `show()` and `isHidden()` sh
 ```
 Hiding and showing DOM elements is dependent on the used library. If you use `JQuery` use the appropriate `hide()` `show()` methods of JQuery.
 
+### DOM Elements of JSON Editor
+Editor in the DOM tree are representation as `DIV` elements. The `DIV` element has attributes (key-value pairs), that indicate the holder of subeditors. The attributes show the JSON schema path and data type of the content. 
+Assume we have data in JSON that looks like this:
+```json
+{
+   "name":{
+     "first": "Jeremy",
+      "last": "Dorn"
+   },
+   "age": 25
+} 
+``` 
+
+
 ## Git-Clone, Fork and Pull Request
 The modification can be performed in 2 different ways:
 
