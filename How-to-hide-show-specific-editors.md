@@ -83,12 +83,10 @@ Application of this syntax to the methods `hide()`, `show()` and `isHidden()` sh
   show: function() {
     this.hidden = false;
     // show the DOM div-tag for the editor e.g. with JQuery
-    ....
   },
   hide: function() {
     this.hidden = true;
-    // hide the DOM div-tag for the editor
-    ....
+    // hide the DOM div-tag for the editor e.g. with JQuery
   },
   isHidden: function() {
     return this.hidden;
@@ -99,5 +97,9 @@ Hiding and showing DOM elements is dependent on the used library. If you use `JQ
 
 ## Pull Request
 The modification have the follwing steps:
-* `git clone http` 
+* `git clone https://github.com/json-editor/json-editor.git` 
+* `npm install`
+* Modify the file `src/editor.js` according to your needs.
+* build the `json-editor` with `npm run build` and test the `hide()` `show()` methods for specific editor elements.
+
  
