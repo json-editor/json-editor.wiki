@@ -66,5 +66,35 @@ If you want to have the `hide()` and `show()` feature/methods for your fork, ana
 ### Analyse the API Definition for enable()/disable()
 The methods for `disable()` and `enable()` of the JSON editors in the editor tree are defined in [`src/editor.js`](https://github.com/json-editor/json-editor/blob/master/src/editor.js) (see line 520 ff.).  The file defines the [`Abstract JSON Editor`](https://github.com/json-editor/json-editor/blob/master/src/editor.js) from which all generated editors for specific data types inherit the attributes and method (e.g. date, string, array, number, boolean,...). The methods are defined for `disable()` and `enable()` the with the following code: 
 ```javascript
+   enable: function() {
+    this.disabled = false;
+  },
+  disable: function() {
+    this.disabled = true;
+  },
+  isEnabled: function() {
+    return !this.disabled;
+  },
+  
 ```
+Application of this syntax to the methods `hide()`, `show()` and `isHidden()` should be added in your `json-editor` fork in the Abstract JSON Editor `src/editor.js`, with the follwing methods header. 
 
+```javascript
+  show: function() {
+    this.hidden = false;
+    // show the DOM div-tag for the editor e.g. with JQuery
+    ....
+  },
+  hide: function() {
+    this.hidden = true;
+    // hide the DOM div-tag for the editor
+    ....
+  },
+  isHidden: function() {
+    return this.hidden;
+  },
+  
+```
+Hiding and showing DOM elements is dependent on the used library. If you use `JQuery` use the appropriate `hide()` `show()` methods of JQuery.
+
+ 
