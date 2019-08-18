@@ -95,11 +95,21 @@ Application of this syntax to the methods `hide()`, `show()` and `isHidden()` sh
 ```
 Hiding and showing DOM elements is dependent on the used library. If you use `JQuery` use the appropriate `hide()` `show()` methods of JQuery.
 
-## Pull Request
-The modification have the follwing steps:
+## Git-Clone, Fork and Pull Request
+The modification can be performed in 2 different ways:
+
+### Git Clone
 * `git clone https://github.com/json-editor/json-editor.git` 
 * `npm install`
 * Modify the file `src/editor.js` according to your needs.
 * build the `json-editor` with `npm run build` and test the `hide()` `show()` methods for specific editor elements.
 
- 
+### Fork
+* Login with your GitHub account,
+* fork the library with `fork`-Button in [`https://github.com/json-editor/json-editor`](https://github.com/json-editor/json-editor).
+* clone your fork locally with `git clone https://github.com/myuser/json-editor.git` 
+* Modify the file `src/editor.js` according to your needs.
+* Commit all changes to your remote repository of your fork of the `json-editor`
+
+### Pull Request
+After testing your might regard this feature as helpful for other, you might consider a Pull Request so that this features are added to the standard repository. 
