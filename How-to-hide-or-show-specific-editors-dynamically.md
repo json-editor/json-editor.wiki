@@ -107,8 +107,22 @@ Assume we have data in JSON that looks like this:
    "age": 25
 } 
 ``` 
-
-
+The key/value pair for the firstname `first` is of data schema type `string`. The schema path to the data is `root.name.first`. According to the structure of the data the `DIV` holder for the `firstname` editor looks like this:
+```html
+<div data-schematype="string" data-schemapath="root.name.first">
+   ...
+</div>
+```  
+### Access to Editors in the DOM
+If we want to access this editor in the DOM we can use the following options without altering the current code of the JSON Editor. With the following code you get all editors with the `data-schemapath="root.name.first"`. It can be more than one, if you have more instances of the JSON editor handled in your DOM.  
+```javascript
+var ed_array = document.querySelectorAll('[data-schemapath="root.name.first"]'); 
+```
+If you use JQuery in your project you can select the editors with:
+```javascript
+var ed_array = $('[data-schemapath="root.name.first"]'); 
+```
+ 
 ## Git-Clone, Fork and Pull Request
 The modification can be performed in 2 different ways:
 
