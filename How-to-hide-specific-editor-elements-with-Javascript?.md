@@ -3,11 +3,59 @@ with the options of specific editor elements some key value pairs can be stored 
 ## Difference between Collapse instead of Hide/Show
 JSON editor is organised like a tree of editors in which every tree node is represented by an editor for a specific element (string, number, boolean, array, hash, ...).
 * Collapse shows/hides a specific editor with all sub-editor, but collapse does not hide the editor title and the collapse button,... of the editor in tree. 
-* Hide/Show should hide even the title and the collapse buttons,
+* Hide/Show should hide even the title and the collapse buttons.
 
-## API Usage (not implemented yet)
+## Application of hide() show() methods for Editors
+In a mobile application is makes sense to show just parts of the whole JSON editor (i.e. parts of the tree of editors). You can treat parts of the editor as pages of a mobile application or even desktop application. The whole JSON editor handles the whole JSON. Assume we use a [Hamburger Menu](https://niebert.github.io/hamburger_menu_app) and call a method from the JSON editor from the menu items. E.g. a click on the menu item  `Settings` calls a script that
+* shows the `root.settings` part of the JSON editor and 
+* hides the `root.data` part of the JSON editor.
+A click on the menu item  `Data` calls another script that
+* shows the `root.data` part of the JSON editor and 
+* hides the `root.settings` part of the JSON editor.
+Hiding and showing editor support users of [WebApps](https://en.wikiversity.org/wiki/WebApps_with_LocalStorage_and_AppCache) to get just the selected part of the JSON editor. 
+
+## API Definition 
+First we analyse the existing syntax for instances of the JSON editors. We look at the method `disable()` that is available of the each editor tree nodes (i.e. root node is the entire editor or subeditors with a specific ID e.g. `root.location`): 
 ```javascript
-jsoneditor.getEditor('root.name').hide();
-jsoneditor.getEditor('root.name').show();
+// Disable entire form
+editor.disable();
+
+// Disable part of the form
+editor.getEditor('root.location').disable();
+
+// Enable entire form
+editor.enable();
+
+// Enable part of the form
+editor.getEditor('root.location').enable();
+
+// Check if form is currently enabled
+if(editor.isEnabled()) alert("It's editable!");
+```
+To in line with existing syntax for instances of editors we apply that for the hiding editors
+```javascript
+
+// Hide entire form
+editor.hide();
+
+// hide the JSON editor with the id 'root.name'
+editor.getEditor('root.name').hide();
+
+// show the JSON editor with the id 'root.name'
+editor.getEditor('root.name').show();
+
+// Hide part of the form
+editor.getEditor('root.location').disable();
+
+// Show entire form
+editor.show();
+
+// Show part of the form and then disable() editor
+var ed = editor.getEditor('root.location');
+ed.show();
+ed.disable();
+
+// Check if form is currently hidden
+if(editor.isHidden()) alert("Editor is hidden!");
 
 ```
