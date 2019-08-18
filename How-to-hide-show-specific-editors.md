@@ -97,4 +97,7 @@ Application of this syntax to the methods `hide()`, `show()` and `isHidden()` sh
 ```
 Hiding and showing DOM elements is dependent on the used library. If you use `JQuery` use the appropriate `hide()` `show()` methods of JQuery.
 
+## Pull Request
+The modification have the follwing steps:
+* `git clone http` 
  
