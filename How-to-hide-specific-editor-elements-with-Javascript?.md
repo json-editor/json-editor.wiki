@@ -61,4 +61,6 @@ if(editor.isHidden()) alert("Editor is hidden!");
 ```
 
 ## Implementation
-If you want to have the `hide()` and `show()` methods in you fork available, analyse the definition of the basic editor class in This basic class is extended for specific purpose of JSON editors in the tree node e.g. for arrays, numbers, strings, colors, dates, ... .
+If you want to have the `hide()` and `show()` feature/methods for your fork, analyse the [definition of the abstract editor class](https://github.com/json-editor/json-editor/blob/master/src/editor.js) in `src/editor.js`. All other editors extend this [definition of an abstract editor](https://github.com/json-editor/json-editor/blob/master/src/editor.js). Other editors extend the abstract editors and a editor for a specific purpose (e.g. dates) inherit all methods from the basic editor. Specific JSON editors that are use for in the tree node e.g. for arrays, numbers, strings, colors, dates, ... inherit these methods.
+
+### Analyse the API Definition for Enable
