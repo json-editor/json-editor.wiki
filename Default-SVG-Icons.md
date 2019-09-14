@@ -9,7 +9,7 @@ An example for a Hamburger Menu Application is a repository, that uses the `icon
 * the ZIP file [`hamburger_menu_app.zip`](https://github.com/niebert/hamburger_menu_app/archive/master.zip) was generated with a test version of [JSONEditor4Menu](https://niebert.github.io/hamburger-menu-creator) and this repository is a template ZIP for the generated ZIP file the user menu.
 
 
-   <h3>Hamburger Menu App Demo: https://niebert.github.io/hamburger_menu_app </h3>
+   Hamburger Menu App Demo: https://niebert.github.io/hamburger_menu_app 
 
 ## JSON Editor and SVG Icons
 The Wiki resource shows how to use icons with an additional icon librariy, which requires modifications in `src/iconlib.js` as Abstract Class in your fork or you can add a new `IconLib` for using the icons together with other iconlibs. In this case the SVG icons will be added and defined in  `src/iconlibs/*.js`. In general SVG icons can be used by loading them directly from the file system or server e.g. with an image tag (`img`). SVG icons can also be integrated with style sheets - see [CSS tricks to embed SVG as Menu Icons](https://css-tricks.com/lodge/svg/09-svg-data-uris/)
