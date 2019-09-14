@@ -1,0 +1,1 @@
+If you want to use the SVG icons in the JSON Editor for the buttons, then this Wiki page may to support SVG images in applications. In general icons are bundled in stored as fonts (e.g. with [Font Awesome]()
