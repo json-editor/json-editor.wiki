@@ -42,7 +42,7 @@ The icon will be injected just as `img` tag, that will look in a hard coded way 
 <img src='data:image/svg+xml;utf8,<svg ... > ... </svg>'>
 ```
 
-If you want to create that with Javascript in the DOM you can expand the Abstract class with the method `getIconSVG()`. Add this method to the Abstract Class for `iconlibs` in the file `src/iconlib.js`:
+If you want to create that with Javascript in the DOM you can expand the Abstract class to create a new `iconlib`. with the method `getIcon()` with create an `img` tag instead of an `i`-tag for the icon. Add new Icon Lib and overwrite method `getIcon()` that is inherited from the Abstract Class for `iconlibs` in the file `src/iconlib.js`. The original method `getIcon()` can not be used, because it is designed to create an `i`-tag and the icon will be selected by adding a specific class name to the `i`-tag, e.g. <i class="fa fa-floppy-o"></i>` for an icon for a `Save` button. `svg4icon` contains the XML code for the icon, that is stored in `mapping`.
 ```javascript
 getIcon: function(key,height,width) {
   var icon4dom = null;
@@ -62,3 +62,14 @@ getIcon: function(key,height,width) {
   return icon4dom;
 }
 ```
+This tutorial show how to add a new iconlib to the JSON editor and shows how to overwrite the inherited method `getIcon()` in `src/iconlib.js`. If you new icon library has the name `svgicons` this method will be defined in a new file `src/iconlibs/svgicons.js`. Analyze the existing iconlibs first in `src/iconlibs/*.js` to understand the definition of Icon libraries in general. 
+
+## Requirements
+Assume you have cloned the library `jsoneditor` to you local filesystem.
+* `git clone <gir-repo-url>`
+* `cd <path2jsoneditor>`
+* `npm install`
+* Add the icon library as mentioned above
+* build with `npm run build`
+* use the build `dist/jsoneditor.js` in your WebApp to the library.
+  
