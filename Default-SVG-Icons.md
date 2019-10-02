@@ -17,9 +17,13 @@ The Wiki resource shows how to use icons with an additional icon librariy, which
 
 Underlying concepts for a CDN and font independent integration of icons in the JSON editor are describe in the following paragraph (keep in mind that this iconlib is not integrated in version:
 
+### SVG Icons stored in a Array of Strings
+
 * SVG images are in fact strings with a XML format, so these
 * Store the required SVG strings for all icons in a hash so that the string can be accessed by `mapping` attribute of the iconlib class e.g. by `mapping["collapse"]` or `mapping.collapse` you will get the XML string for the `collapse` icon. The value of the mapping would contain the string of the SVG icon.
 
+### Storage of Icons in an Associative Array/Hash
+The hash `mapping` maps a key to the `XML` source code of the `SVG` icon (Scalable Vector Graphics).
 The JSON editor requires just a few basic icons that can be selected for the repository [Icons4Menu](https://www.github.com/niebert/icons4menu).
 ```javascript
 mapping : {
@@ -41,6 +45,7 @@ The icon will be injected just as `img` tag, that will look in a hard coded way 
 ```html
 <img src='data:image/svg+xml;utf8,<svg ... > ... </svg>'>
 ```
+
 
 If you want to create that with Javascript in the DOM you can expand the Abstract class to create a new `iconlib`. with the method `getIcon()` with create an `img` tag instead of an `i`-tag for the icon. Add new Icon Lib and overwrite method `getIcon()` that is inherited from the Abstract Class for `iconlibs` in the file `src/iconlib.js`. The original method `getIcon()` can not be used, because it is designed to create an `i`-tag and the icon will be selected by adding a specific class name to the `i`-tag, e.g. <i class="fa fa-floppy-o"></i>` for an icon for a `Save` button. `svg4icon` contains the XML code for the icon, that is stored in `mapping`.
 ```javascript
