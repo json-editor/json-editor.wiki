@@ -47,6 +47,7 @@ The icon will be injected just as `img` tag, that will look in a hard coded way 
 ```
 ### Default Icons from `icons4menu`
 You can download the repository 
+
 | Icon | File  | Folder  |  Source File | Licence  | Add Date |
 |---|---|---|---|---|---|
 
