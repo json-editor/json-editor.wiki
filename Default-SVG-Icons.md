@@ -27,16 +27,16 @@ The hash `mapping` maps a key to the `XML` source code of the `SVG` icon (Scalab
 The JSON editor requires just a few basic icons that can be selected for the repository [Icons4Menu](https://www.github.com/niebert/icons4menu).
 ```javascript
 mapping : {
-  collapse: '<svg ... > ... </svg>',
-  expand: '<svg ... > ... </svg>',
-  "delete": '<svg ... > ... </svg>',
-  edit: '<svg ... > ... </svg>',
-  add: '<svg ... > ... </svg>',
-  cancel: '<svg ... > ... </svg>',
-  save: '<svg ... > ... </svg>',
-  moveup: '<svg ... > ... </svg>',
-  movedown: '<svg ... > ... </svg>',
-  upload: '<svg ... > ... </svg>'
+  collapse: 'data:image/svg+xml;utf8,<svg ... > ... </svg>',
+  expand: 'data:image/svg+xml;utf8,<svg ... > ... </svg>',
+  "delete": 'data:image/svg+xml;utf8,<svg ... > ... </svg>',
+  edit: 'data:image/svg+xml;utf8,<svg ... > ... </svg>',
+  add: 'data:image/svg+xml;utf8,<svg ... > ... </svg>',
+  cancel: 'data:image/svg+xml;utf8,<svg ... > ... </svg>',
+  save: 'data:image/svg+xml;utf8,<svg ... > ... </svg>',
+  moveup: 'data:image/svg+xml;utf8,<svg ... > ... </svg>',
+  movedown: 'data:image/svg+xml;utf8,<svg ... > ... </svg>',
+  upload: 'data:image/svg+xml;utf8,<svg ... > ... </svg>'
 },
 ```
 * If you want to have these SVG icons as default, add the `mapping` to the abstract class in `src/iconlib.js`.
@@ -45,6 +45,12 @@ The icon will be injected just as `img` tag, that will look in a hard coded way 
 ```html
 <img src='data:image/svg+xml;utf8,<svg ... > ... </svg>'>
 ```
+### Default Icons from `icons4menu`
+You can download the repository 
+| Icon | File  | Folder  |  Source File | Licence  | Add Date |
+|---|---|---|---|---|---|
+
+### Create the `mapping` Object from `icons4menu`
 
 
 If you want to create that with Javascript in the DOM you can expand the Abstract class to create a new `iconlib`. with the method `getIcon()` with create an `img` tag instead of an `i`-tag for the icon. Add new Icon Lib and overwrite method `getIcon()` that is inherited from the Abstract Class for `iconlibs` in the file `src/iconlib.js`. The original method `getIcon()` can not be used, because it is designed to create an `i`-tag and the icon will be selected by adding a specific class name to the `i`-tag, e.g. <i class="fa fa-floppy-o"></i>` for an icon for a `Save` button. `svg4icon` contains the XML code for the icon, that is stored in `mapping`.
