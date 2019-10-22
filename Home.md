@@ -255,7 +255,3 @@ More documentation for `core.js` coming soon.
 Defaults (src/defaults.js)
 ------------------------
 This file sets default options and makes it possible to use JSON Editor without any configuration if desired.  Any of the defaults can be overridden after JSON Editor is loaded on the page.
-
-jQuery Wrapper (src/jquery.js)
-------------------------
-JSON Editor can also be used as a jQuery plugin. This feature is deprecated and may be removed in the future.  This file creates a small jQuery plugin and dispatches calls to the real JSONEditor library. If jQuery is not loaded on the page, this file does nothing.
