@@ -41,7 +41,7 @@
 * $dynamicAnchor and $dynamicRef
 * prefixItems
 * validation output formats:
-** "flag", "basic", "detailed", or "verbose";
-** "valid", "errors", "annotations"
-** keywordLocation, absoluteKeywordLocation, instanceLocation
+    * "flag", "basic", "detailed", or "verbose";
+    * "valid", "errors", "annotations"
+    * keywordLocation, absoluteKeywordLocation, instanceLocation
 * format: date-time, email, idn-email
