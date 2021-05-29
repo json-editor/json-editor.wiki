@@ -5,7 +5,7 @@
 * booleans as schemas, i.e., `true` is equivalent to `{}`, `false` is equivalent to `{"not": {}}`
 * [~"propertyNames"~](https://github.com/json-editor/json-editor/issues/811)
 * "contains"
-* ["const"](https://github.com/json-editor/json-editor/pull/930)
+* [~"const"~](https://github.com/json-editor/json-editor/pull/930)
 * "required" allows an empty array
 * "dependencies" allows an empty array for property dependencies
 * "format": "uri-reference", "uri-template", "json-pointer"
