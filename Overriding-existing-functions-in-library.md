@@ -16,3 +16,13 @@ JSONEditor.defaults.editors.integer.prototype.sanitize = function(value) {
   return value;
 };
 ````
+
+Note that of course you can also override functions in AbstractEditor and AbstractTheme, but be sure to ensure they themselves are not replaced in other derived editors.  It's a simple way of testing simple changes without needing to rebuild or have a build environment.
+
+Example:
+
+````javascript
+this.JSONEditor.AbstractEditor.prototype.getNumColumns = function() {
+  return 13;
+}
+````
