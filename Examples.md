@@ -1,17 +1,16 @@
 ### "I agree" - Single checkbox, unchecked by default
 
-```
+```json
 {
   "properties": {
     "complies": {
-      "type": "boolean",
       "title": "Do you comply?",
-      "default": false,
+      "type": "boolean",
       "format": "checkbox",
-      "enum": [
-        true
-      ]
+      "const": true,
+      "default": false
     }
   }
 }
+
 ```
