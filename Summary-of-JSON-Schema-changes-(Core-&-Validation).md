@@ -32,7 +32,7 @@
 * unevaluatedItems
 * unevaluatedProperties
 * dependentRequired (split from dependencies)
-* maxContains and minContains
+* [~maxContains and minContains~](https://github.com/json-editor/json-editor/pull/1337)
 * more formats: "duration", "uuid"
 * contentSchema
 * deprecated
