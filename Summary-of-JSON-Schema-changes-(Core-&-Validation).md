@@ -4,7 +4,7 @@
 * "exclusiveMinimum" and "exclusiveMaximum" changed from a boolean to a number
 * booleans as schemas, i.e., `true` is equivalent to `{}`, `false` is equivalent to `{"not": {}}`
 * [~"propertyNames"~](https://github.com/json-editor/json-editor/issues/811)
-* "contains"
+* [~"contains"~](https://github.com/json-editor/json-editor/pull/1337)
 * [~"const"~](https://github.com/json-editor/json-editor/pull/930)
 * "required" allows an empty array
 * "dependencies" allows an empty array for property dependencies
@@ -13,7 +13,7 @@
 
 ### JSON Schema [7](https://json-schema.org/draft-07/json-schema-release-notes.html)
 * "$comment"
-* "if", "then", "else"
+* [~"if", "then", "else"~](https://github.com/json-editor/json-editor/pull/1336)
 * "readOnly"
 * "writeOnly"
 * "contentMediaType"
