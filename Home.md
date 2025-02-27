@@ -127,17 +127,17 @@ Themes handle DOM creation, layout, and styling of JSON Editor forms. All themes
 There are a handful of themes provided by default and it's fairly easy to create your own. The methods in the abstract class return sensible default DOM node structures, so in most cases you can just do something like this:
 
 ```js
-JSONEditor.defaults.themes.mytheme = JSONEditor.AbstractTheme.extend({
-  getTable: function() {
+JSONEditor.defaults.themes.mytheme = class mytheme extends JSONEditor.AbstractTheme {
+  getTable() {
     // Base function creates an empty <table> DOM element
-    var el = this._super();
+    var el = super.getTable();
     
     // Modify this base element
     el.style.fontSize = '50px';
 
     return el;
   }
-});
+};
 ```
 
 Template (src/template.js)
